@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36414.22 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CharacterCreator", "CharacterCreator\CharacterCreator.csproj", "{711DAC41-C673-473D-B60C-A578CCFCCDDB}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{711DAC41-C673-473D-B60C-A578CCFCCDDB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{711DAC41-C673-473D-B60C-A578CCFCCDDB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{711DAC41-C673-473D-B60C-A578CCFCCDDB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{711DAC41-C673-473D-B60C-A578CCFCCDDB}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {3C72ABC3-928B-4400-A693-DC2ED50F44F1}
+	EndGlobalSection
+EndGlobal
